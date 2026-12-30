@@ -559,7 +559,7 @@ The project successfully passed the Moulinette evaluation and was validated at 1
 - [write(2) — Linux Manual Page](https://man7.org/linux/man-pages/man2/write.2.html)
 - [ar — GNU Binary Utilities](https://sourceware.org/binutils/docs/binutils/ar.html)
 - [GNU Make Manual](https://www.gnu.org/software/make/manual/make.html)
-- [System V AMD64 ABI](https://gitlab.com/x86-psABIs/x86-64-ABI)
+- [Va list](https://softwareengineering.stackexchange.com/questions/232838/what-is-the-underlying-mechanism-behind-va-list-and-where-is-it-defined)
 
 ### AI Usage
 
